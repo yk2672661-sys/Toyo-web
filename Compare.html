@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AB Toys</title>
+  <link rel="icon" type="image/png" href="piclumen-1765784498851.png">
+  <link rel="stylesheet" href="compare.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-container">
+    <a href="index.html">
+      <img src="Home image/piclumen-1765784498851.png" class="logo">
+    </a>
+
+    <div class="link-area">
+      <a href="index.html">Home</a>
+      <a href="Brand.html">Brand</a>
+      <a href="age.html">Age</a>
+      <a href="Compare.html">Compare</a>
+      <a href="product.html">Product</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <a href="index.html" class="btn-explore">Explore</a>
+  </div>
+</nav>
+
+ <h1 style="color: skyblue; margin-top: 30px; margin-bottom: 30px;"> Compare page</h1>
+    <div class="container">
+        <div class="col-md-9 mx-auto">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Select product</th>
+                        <th>
+                            <select class="form-control" id="select1" onchange="item1(this.value)">
+                                <option value="0">Select</option>
+                            </select>
+                        </th>
+
+                        <th>
+                            <select class="form-control" id="select2" onchange="item2(this.value)">
+                                <option value="0">Select</option>
+                            </select>
+                        </th>
+                    </tr>
+                    <tr>
+                        <th>Product Image</th>
+                        <td style="width: 20vw; height: 200px;">
+                            <img class="img-fluid" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/1665px-No-Image-Placeholder.svg.png"
+                                id="img1" alt=" ">
+                        </td>
+                        <td style="width: 20vw;">
+                            <img class="img-fluid" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/1665px-No-Image-Placeholder.svg.png"
+                                id="img2" alt=" ">
+                        </td>
+                    </tr>
+                </thead>
+                
+                <tbody>
+                    <tr>
+                        <th>Product Price</th>
+                        <td id="price1">N/A</td>
+                        <td id="price2">N/A</td>
+                    </tr>
+                    <tr>
+                        <th>Product Description</th>
+                        <td id="description1">N/A</td>
+                        <td id="description2">N/A</td>
+                    </tr>
+                    <tr>
+                        <th>Product Brand</th>
+                        <td id="brand1">N/A</td>
+                        <td id="brand2">N/A</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>AB Toys</h3>
+      <p>
+        Bringing fun, creativity, and joy to every child with high-quality toys.
+      </p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Brand.html">Brand</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="age.html">Age</a></li>
+        
+        
+      </ul>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: AB2672661@gmail.com</p>
+      <p>Phone: 0305-2014566</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 AB Toys | All Rights Reserved</p>
+  </div>
+</footer>
+
+    <script src="data.js"></script>
+    <script src="compare.js"></script>
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js "></script>
+    </body>
+</html>

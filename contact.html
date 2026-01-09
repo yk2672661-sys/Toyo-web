@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AB Toys</title>
+  <link rel="icon" type="image/png" href="piclumen-1765784498851.png">
+  <link rel="stylesheet" href="contact.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-container">
+    <a href="index.html">
+      <img src="Home image/piclumen-1765784498851.png" class="logo">
+    </a>
+
+    <div class="link-area">
+      <a href="index.html">Home</a>
+      <a href="Brand.html">Brand</a>
+      <a href="age.html">Age</a>
+      <a href="Compare.html">Compare</a>
+      <a href="product.html">Product</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <a href="index.html" class="btn-explore">Explore</a>
+  </div>
+</nav>
+
+<h1 style="margin-top: 30px; color: black;">Contact us</h1>
+<div id="kala">
+<div class="hose">
+    <i class="fa-solid fa-phone"></i>
+    <p>0333-3840188</p>
+</div>
+<div class="hose">
+  <i class="fa-solid fa-inbox"></i>
+    <p>yk2672661@gmail.com</p>
+</div>
+<div class="hose">
+    <i class="fa-solid fa-location-crosshairs"></i>
+    <p>Aptech metro main gate </p>
+</div>
+</div>
+
+<div id="form">
+  <form id="contactForm">
+    <div id="form1">
+      <h5>Your Name</h5> 
+      <input type="text" id="name" name="name" placeholder="Enter your name">
+      <span class="error" id="nameError"></span>
+      <br><br>
+
+      <h5>Your Email</h5>
+      <input type="text" id="email" name="email" placeholder="Enter your email" >
+      <span class="error" id="emailError"></span>
+      <br><br>
+
+      <h5>Subject</h5>
+      <input type="text" id="subject" name="subject" placeholder="Enter subject" >
+      <span class="error" id="subjectError"></span>
+      <br><br>
+
+      <h5>Message</h5>
+      <textarea id="message" name="message" placeholder="Write your message" ></textarea>
+      <span class="error" id="messageError"></span>
+      <br><br>
+
+      <button type="submit">Send</button>
+    </div>
+  </form>
+</div>
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>AB Toys</h3>
+      <p>
+        Bringing fun, creativity, and joy to every child with high-quality toys.
+      </p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Brand.html">Brand</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="age.html">Age</a></li>
+        
+      </ul>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: AB2672661@gmail.com</p>
+      <p>Phone: 0305-2014566</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 AB Toys | All Rights Reserved</p>
+  </div>
+  
+</footer>
+
+
+
+<script>
+  document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault(); 
+
+  document.querySelectorAll(".error").forEach(el => el.innerText = "");
+
+  let isValid = true;
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const subject = document.getElementById("subject").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  if(name === "") {
+    document.getElementById("nameError").innerText = "Please enter your name";
+    isValid = false;
+  }
+
+
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if(email === "") {
+    document.getElementById("emailError").innerText = "Please enter your email";
+    isValid = false;
+  } else if(!emailPattern.test(email)) {
+    document.getElementById("emailError").innerText = "Enter a valid email";
+    isValid = false;
+  }
+
+  if(subject === "") {
+    document.getElementById("subjectError").innerText = "Please enter the subject";
+    isValid = false;
+  }
+
+  if(message === "") {
+    document.getElementById("messageError").innerText = "Please enter your message";
+    isValid = false;
+  }
+
+  if(isValid) {
+    alert("Form submitted successfully!");
+    this.submit(); 
+  }
+});
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

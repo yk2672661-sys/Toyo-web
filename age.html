@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AB Toys</title>
+  <link rel="icon" type="image/png" href="piclumen-1765784498851.png">
+  <link rel="stylesheet" href="age.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav>
+  <div class="nav-container">
+
+    <a href="index.html">
+      <img src="Home image/piclumen-1765784498851.png" class="logo">
+    </a>
+
+    <div class="link-area">
+      <a href="index.html">Home</a>
+      <a href="Brand.html">Brand</a>
+      <a href="age.html">Age</a>
+      <a href="Compare.html">Compare</a>
+      <a href="product.html">Product</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+     <a href="index.html" class="btn-explore">Explore</a>
+  </div>
+</nav>
+
+  <div class="allcard">
+    <div class="card1" onclick="filterByAge('1 - 5')">
+      <h1 style="margin-left: 8%; font-size: 36px;" >Age</h1>
+      <p>1 - 5</p>
+    </div>
+    <div class="card1" onclick="filterByAge('6 - 11')">
+      <h1 style="margin-left: 2%; font-size: 36px;" >Age</h1>
+      <p>6 - 11</p>
+    </div>
+    <div class="card1" onclick="filterByAge('12 - 18')">
+      <h1 style="margin-left: 0.3%; font-size: 36px;" >Age</h1>
+      <p>12 - 18</p>
+    </div>
+  </div>
+</div>
+
+<p id="input"></p>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>AB Toys</h3>
+      <p>
+        Bringing fun, creativity, and joy to every child with high-quality toys.
+      </p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Brand.html">Brand</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="age.html">Age</a></li>
+        
+      </ul>
+    </div>
+    <img src=""alt="">
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: AB2672661@gmail.com</p>
+      <p>Phone: 0305-2014566</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 AB Toys | All Rights Reserved</p>
+  </div>
+</footer>
+<script src="age.js"></script>
+<script>
+  fetch("age.json")
+  .then(response => response.json())
+  .then(data => {
+
+    let output = "";
+
+    for (let product of data) {
+      output += `
+        <div style="color: gray;" class="toy-card">
+          <span class="toy-badge" style="margin-left:10px; margin-top:10px;">NEW</span>
+          <img src="${product.image}" class="toy-img">
+
+          <div class="toy-content">
+            <h3>${product.productname}</h3>
+            <p>${product.about}</p>
+
+            <div class="toy-footer">
+              <span class="price">${product.price}</span>
+              <button class="buy-btn">Buy Now</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    document.querySelector("#input").innerHTML = `
+      <div class="fun">
+        ${output}
+      </div>
+    `;
+  })
+  .catch(error => console.log(error));
+
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,107 @@
+[
+  {
+    "productname": "Car",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/prawito-hudoro-C6VLxCiahuM-unsplash.jpg",
+    "price": "rupees:3000",
+    "word": "car.docx"
+  },
+  {
+    "productname": "Ghost",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/608281210836265.671842570cd97.jpg",
+    "price": "rupees:2200",
+    "word": "ghost.docx"
+  },
+  {
+    "productname": "Car",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/toy image/mink-mingle-Riz1qAplMQk-unsplash.jpg",
+    "price": "rupees:2200",
+    "word": "car1.docx"
+  },
+  {
+    "productname": "Space",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/toy image/jose-betancourt-NHIP7M3EB9w-unsplash.jpg",
+    "price": "rupees:2200",
+    "word": "space.docx"
+  },
+  {
+    "productname": "Jeep",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/haidan-tEr_DQw972Y-unsplash.jpg",
+    "price": "rupees:2200",
+    "word": "jeep.docx"
+  },
+  {
+    "productname": "Cube",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/toy image/kenny-eliason-lbqZUefMLvQ-unsplash.jpg",
+    "price": "rupees:2200",
+    "word": "cube.docx"
+  },
+  {
+    "productname": "Robot",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/toy image/emilipothese-LEPhZkQbUrk-unsplash.jpg",
+    "price": "rupees:2200",
+    "word": "robot.docx"
+  },
+  {
+    "productname": "Car",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/toy image/giorgio-trovato-p0OlRAAYXLY-unsplash.jpg",
+    "price": "rupees:2200",
+    "word": "car2.docx"
+  },
+  {
+    "productname": "Toy",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/toy image/david-briggs-avRd6COyLBY-unsplash.jpg",
+    "price": "rupees:2200",
+    "word": "toy.docx"
+  },
+  {
+    "productname": "Bear",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/toy image/carter-baran-75IgLbgqRls-unsplash.jpg",
+    "price": "rupees:2200",
+    "word": "bear.docx"
+  },
+  {
+    "productname": "Ship",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/eugene-chystiakov-b2V3IxCBwyo-unsplash.jpg",
+    "price": "rupees:2200",
+    "word": "ship.docx"
+  },
+  {
+    "productname": "Space",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/nick-fewings-cYornPRfGOw-unsplash.jpg",
+    "price": "rupees:2200",
+    "word": "space.docx"
+  },
+  {
+    "productname": "Car",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/toy image/3-14.jpg",
+    "price": "rupees:4000",
+    "word": "car.docx"
+  },
+  {
+    "productname": "Iron man",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/toy image/images.jpg",
+    "price": "rupees:3000",
+    "word": "iron-man.docx"
+  },
+  {
+    "productname": "Space",
+    "about": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+    "image": "Home image/toy image/lego.webp",
+    "price": "rupees:5000",
+    "word": "space1.docx"
+  }
+]

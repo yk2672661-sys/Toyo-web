@@ -1,0 +1,116 @@
+[
+    {
+        "productname": "Car",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/prawito-hudoro-C6VLxCiahuM-unsplash.jpg",
+        "price":"rupees:2200",
+        "age":"12 - 18"
+
+    },
+
+    {
+        "productname": "Ghost",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/608281210836265.671842570cd97.jpg",
+        "price":"rupees:1600",
+        "age":"1 - 5"
+    },
+
+    {
+        "productname": "Car",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/toy image/mink-mingle-Riz1qAplMQk-unsplash.jpg",
+        "price":"rupees:1300",
+        "age":"1 - 5"
+    },
+
+    {
+        "productname": "Space",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/toy image/jose-betancourt-NHIP7M3EB9w-unsplash.jpg",
+        "price":"rupees:2400",
+        "age":"1 - 5"
+    },
+    {
+        "productname": "Jeep",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/haidan-tEr_DQw972Y-unsplash.jpg",
+        "price":"rupees:1000",
+        "age":"1 - 5"
+    },
+
+    {
+        "productname": "Cube",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/toy image/kenny-eliason-lbqZUefMLvQ-unsplash.jpg",
+        "price":"rupees:2000",
+        "age":"6 - 11"
+    },
+
+    {
+        "productname": "robot",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/toy image/emilipothese-LEPhZkQbUrk-unsplash.jpg",
+        "price":"rupees:2700",
+        "age":"6 - 11"
+    },
+
+    {
+        "productname": "Car",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/toy image/giorgio-trovato-p0OlRAAYXLY-unsplash.jpg",
+        "price":"rupees:2200",
+        "age":"6 - 11"
+    },
+
+    {
+        "productname": "Toy",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/toy image/david-briggs-avRd6COyLBY-unsplash.jpg",
+        "price":"rupees:1500",
+        "age":"6 - 11"
+    },
+
+    {
+        "productname": "Bear",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/toy image/carter-baran-75IgLbgqRls-unsplash.jpg",
+        "price":"rupees:2000",
+        "age":"6 - 11"
+    },
+     {
+        "productname": "Ship",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/eugene-chystiakov-b2V3IxCBwyo-unsplash.jpg",
+        "price":"rupees:2800",
+        "age":"12 - 18"
+    },
+     {
+        "productname": "Space",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/nick-fewings-cYornPRfGOw-unsplash.jpg",
+        "price":"rupees:2500",
+        "age":"12 - 18"
+    },
+    {
+        "productname": "Car",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/toy image/3-14.jpg",
+        "price":"rupees:4000",
+        "age":"12 - 18"
+    },
+    {
+        "productname": "Iron man",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/toy image/images.jpg",
+        "price":"rupees:3000",
+        "age":"12 - 18"
+    },
+    {
+        "productname": "Space",
+        "about":"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus earum facere autem.",
+        "image":"Home image/toy image/lego.webp",
+        "price":"rupees:5000",
+        "age":"1 - 5"
+    }
+]
